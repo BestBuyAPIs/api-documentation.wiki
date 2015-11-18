@@ -1,0 +1,1 @@
+* All headlines should be run through http://www.titlecapitalization.com/
