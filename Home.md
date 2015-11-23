@@ -1,1 +1,1 @@
-Welcome to the api-documentation wiki!
+Are you looking to push an update to the static GitHub pages? See https://github.com/tripit/slate/wiki/Deploying-Slate
