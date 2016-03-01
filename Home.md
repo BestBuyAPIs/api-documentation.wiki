@@ -1,1 +1,1 @@
-Are you looking to push an update to the static GitHub pages? See https://github.com/tripit/slate/wiki/Deploying-Slate
+Are you looking to push an update to the static GitHub pages? Run `rake publish`
